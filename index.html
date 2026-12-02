@@ -7,12 +7,12 @@
     <link rel="icon" href="./icons/icon-512.png" />
     <link rel="stylesheet" href="./style.css" />
 
-    <link rel="manifest" href="/task-management/manifest.json" />
+    <link rel="manifest" href="/task-manager/manifest.json" />
     <meta name="theme-color" content="#2563eb" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="TaskManager" />
-    <link rel="apple-touch-icon" href="/task-management/icon-192.png" />
+    <link rel="apple-touch-icon" href="/task-manager/icon-192.png" />
   </head>
   <body>
     <!-- ============ AUTH SCREEN ============ -->
@@ -728,7 +728,7 @@
       if ("serviceWorker" in navigator) {
         window.addEventListener("load", () => {
           navigator.serviceWorker
-            .register("/task-management/service-worker.js")
+            .register("/task-manager/service-worker.js")
             .then(() => console.log("PWA registered"))
             .catch((error) => console.error(error));
         });
