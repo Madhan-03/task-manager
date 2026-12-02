@@ -1,8 +1,8 @@
 
 {
   "id": "./",
-  "name": "TaskManager",
-  "short_name": "TaskManager",
+  "name": "Task Manager",
+  "short_name": "Task Manager",
   "description": "Manage your tasks and productivity",
   "start_url": "./",
   "scope": "./",
