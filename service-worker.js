@@ -1,9 +1,9 @@
 const CACHE_NAME = "taskmanager-v1";
 
 const APP_FILES = [
-  "/task-management/",
-  "/task-management/index.html",
-  "/task-management/manifest.json",
+  "/task-manager/",
+  "/task-manager/index.html",
+  "/task-manager/manifest.json",
 ];
 
 self.addEventListener("install", (event) => {
