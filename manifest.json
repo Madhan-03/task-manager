@@ -1,23 +1,27 @@
+
 {
+  "id": "./",
   "name": "TaskManager",
   "short_name": "TaskManager",
   "description": "Manage your tasks and productivity",
-  "start_url": "/task-manager/",
-  "scope": "/task-manager/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
   "theme_color": "#2563eb",
   "icons": [
     {
-      "src": "/task-manager/icon-192.png",
+      "src": "./icons/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "/task-manager/icon-512.png",
+      "src": "./icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
